@@ -16,6 +16,9 @@ A tool to help keep an Android handheld's games, saves and save states in step w
 
 ![Home on an AYN Odin 3: a random pick, the library at a glance, and the games last added to RomM](docs/img/odin-home.webp)
 
+> [!IMPORTANT]
+> RomM Sync is in beta. It's generally stable, but some features, such as Android game backup and restore, are less tested.
+
 > [!NOTE]
 > This is an unofficial app, not made or supported by the RomM project. Please report problems [here](https://github.com/AnotherDollar/RomM-Sync/issues), not to them.
 
