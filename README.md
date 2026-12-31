@@ -82,7 +82,7 @@ A tool to help keep an Android handheld's games, saves and save states in step w
 `apksigner verify --print-certs app-release.apk` should show this SHA-256 digest:
 
 ```
-fa5d2f6a11a68764d1432a23f342a3b531d7ae5d8ec86b56c18d42e9ed931a32
+e6604aaeac6bbde42aa4d0d39a1d92f5844a0e3feb58ad125808a7d033fdc37f
 ```
 
 ## More
