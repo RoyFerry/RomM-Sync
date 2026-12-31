@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Plain http is let through here because Android can't ask the user: the app itself uses it only where they allow it (App.allowed).
+         Home servers often have a certificate from an authority of the user's own, which they add in Android's settings. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

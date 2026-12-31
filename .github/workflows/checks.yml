@@ -1,0 +1,36 @@
+name: Checks
+
+on:
+  push:
+    branches: [master]
+    paths-ignore: ["**.md", "design/**"]
+  pull_request:
+    paths-ignore: ["**.md", "design/**"]
+
+# Nothing here needs to change the repository, nor any secret: releases are built and signed by hand.
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      # By their commits, as a tag can be moved.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+      - name: Unit tests
+        run: ./gradlew testDebugUnitTest --console=plain
+      # Apart from the tests, some of which go by the clock.
+      - name: Lint
+        run: ./gradlew :romm:lintDebug :app:lintDebug --console=plain

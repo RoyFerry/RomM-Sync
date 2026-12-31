@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What shows before the app has drawn anything; ui/Theme.kt has the rest. -->
+    <color name="page">#FFF5F5FA</color>
+    <style name="Look" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

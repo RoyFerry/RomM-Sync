@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon: the same outline, with the face buttons cut out. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M0,29.46 L53.06,29.46 C56.12,29.46 56.83,26.87 61.53,26.87 C69.05,26.87 75.16,29.46 78.44,32.75 C80.09,34.39 80.80,35.80 80.09,37.21 C81.27,41.68 81.50,45.91 81.50,52.25 C81.50,61.65 81.27,67.53 78.92,72.22 C75.16,78.81 65.99,81.39 56.59,81.39 L0,81.39 Z M59.90,38.90 a4.7,4.7 0 1,0 9.40,0 a4.7,4.7 0 1,0 -9.40,0 Z M51.80,47.00 a4.7,4.7 0 1,0 9.40,0 a4.7,4.7 0 1,0 -9.40,0 Z M68.00,47.00 a4.7,4.7 0 1,0 9.40,0 a4.7,4.7 0 1,0 -9.40,0 Z M59.90,55.10 a4.7,4.7 0 1,0 9.40,0 a4.7,4.7 0 1,0 -9.40,0 Z" />
+</vector>
